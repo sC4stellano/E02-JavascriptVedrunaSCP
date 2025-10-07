@@ -3,32 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
   <link rel="icon">
-  <script type="text/javascript" src="js/script.js" defer></script>
+  <script type="text/javascript" src="scripts.js" defer></script>
   <title>Manipulando el DOM en javascript</title>
 </head>
 
 
 <body>
  <h1 id="title">Manipulando el DOM en javascript</h1>
+ 
+ <!-- Elementos para los scripts proporcionados -->
+ <div>
+   <p id="parrafo1">Este párrafo cambiará de color</p>
+   <button id="colorBtn">Cambiar Color</button>
+ </div>
+ 
+ <div>
+   <button id="crearParrafoBtn">Crear Párrafo</button>
+   <div id="contenedor"></div>
+ </div>
+ 
+ <div>
+   <button id="eliminarBtn">Eliminar Último</button>
+   <ul id="lista">
+     <li>Elemento 1</li>
+     <li>Elemento 2</li>
+     <li>Elemento 3</li>
+   </ul>
+ </div>
+ 
+ <div>
+   <h2 id="tituloHover">Pasa el ratón por encima</h2>
+ </div>
+ 
+ <div>
+   <button id="toggleBtn">Mostrar/Ocultar</button>
+   <div id="miDiv" style="padding: 10px; background-color: #e0e0e0; margin-top: 10px;">
+     Este div se puede ocultar y mostrar
+   </div>
+ </div>
+
+ <!-- Elementos originales del HTML -->
  <div class="main-div">
   Imagen js : <br>
-  <img src="img/js.png" alt="Imagen Original">
+  <img src="js.png" alt="Imagen Original">
  </div>
+ 
  <div class="old-div">
     Este div se eliminara
  </div>
+ 
  <input type="text" id="filterInput" placeholder="Filtrar la lista">
+ 
  <ul class="lista">
   <li>Pedro Grimaldi</li>
   <li>Sergio Castellano</li>
  </ul>
+ 
  <div>
   <input type="text" id="itemInput" placeholder="Introduce un item">
   <button id="addButton">Añadir</button>
   <ul id="dynamicList"></ul>
  </div>
+ 
  <button id="button">Pulsa aqui</button>
 </body>
 </html>
